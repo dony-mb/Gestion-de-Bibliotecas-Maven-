@@ -1,0 +1,171 @@
+/* FONDO */
+@charset "UTF-8";
+body {
+	background-color: #f5f6fa;
+	font-family: Arial, sans-serif;
+}
+
+/* SIDEBAR */
+.sidebar {
+	background: linear-gradient(135deg, #0d47a1 0%, #1976d2 50%, #1e88e5 100%);
+	min-height: 100vh;
+	color: white;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 250px;
+	z-index: 1000;
+	box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar .nav-link {
+	color: rgba(255, 255, 255, 0.8);
+	padding: 15px 20px;
+	border-radius: 8px;
+	margin: 5px 10px;
+	transition: 0.3s;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+	background: rgba(255, 255, 255, 0.2);
+	color: white;
+}
+
+/* CONTENIDO PRINCIPAL */
+.main-content {
+	margin-left: 250px;
+}
+
+/* NAVBAR */
+.navbar {
+	background: #f2f2f2;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+	padding: 20px;
+}
+
+/* CARDS */
+.card {
+	border: none;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+	border-radius: 10px;
+	margin-bottom: 30px;
+}
+
+.card-header {
+	background: #1976d2;
+	color: white;
+	border-radius: 10px 10px 0 0 !important;
+	padding: 15px 20px;
+	font-weight: bold;
+}
+
+/* FORMULARIO */
+.form-label {
+	font-weight: 600;
+	color: #333;
+	margin-bottom: 5px;
+}
+
+.form-control,
+.form-select {
+	border: 1px solid #ddd;
+	border-radius: 5px;
+	padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+	border-color: #1976d2;
+	box-shadow: 0 0 5px rgba(25, 118, 210, 0.3);
+}
+
+/* BOTONES */
+.btn {
+	border-radius: 5px;
+	padding: 10px 20px;
+	font-weight: 600;
+}
+
+.btn-primary {
+	background: #1976d2;
+	border: none;
+}
+
+.btn-primary:hover {
+	background: #1565c0;
+}
+
+.btn-warning {
+	background: #ffa726;
+	border: none;
+	color: white;
+}
+
+.btn-warning:hover {
+	background: #fb8c00;
+}
+
+.btn-danger {
+	background: #ef5350;
+	border: none;
+}
+
+.btn-danger:hover {
+	background: #e53935;
+}
+
+.btn-secondary {
+	background: #78909c;
+	border: none;
+	color: white;
+}
+
+.btn-secondary:hover {
+	background: #607d8b;
+}
+
+/* TABLA */
+.table {
+	margin-bottom: 0;
+}
+
+.table thead {
+	background: #1976d2;
+	color: white;
+}
+
+.table thead th {
+	border: none;
+	padding: 12px;
+	font-weight: 600;
+}
+
+.table tbody tr:hover {
+	background: #e3f2fd;
+}
+
+.table tbody td {
+	padding: 12px;
+	vertical-align: middle;
+}
+
+/* BADGES */
+.badge {
+	padding: 6px 12px;
+	border-radius: 15px;
+	font-weight: 600;
+}
+
+.badge.bg-success {
+	background: #43a047 !important;
+}
+
+.badge.bg-warning {
+	background: #ffa000 !important;
+	color: white !important;
+}
+
+.badge.bg-danger {
+	background: #e53935 !important;
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             version="3.0"
+             xsi:schemaLocation="
+             https://jakarta.ee/xml/ns/persistence
+             https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+
+    <persistence-unit name="bibliotecaPU" transaction-type="RESOURCE_LOCAL">
+
+        <!-- Proveedor Hibernate -->
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <!-- AQUÍ agregas tus entidades -->
+        <class>model.Libro</class>
+
+        <properties>
+
+            <!-- Driver -->
+            <property name="jakarta.persistence.jdbc.driver"
+                      value="com.mysql.cj.jdbc.Driver"/>
+
+            <!-- URL de conexión -->
+            <property name="jakarta.persistence.jdbc.url"
+                      value="jdbc:mysql://127.0.0.1:3306/bd_gestion_biblioteca?serverTimezone=America/Lima"/>
+
+            <!-- Usuario -->
+            <property name="jakarta.persistence.jdbc.user"
+                      value="root"/>
+
+            <!-- Password (vacío en XAMPP) -->
+            <property name="jakarta.persistence.jdbc.password"
+                      value=""/>
+
+            <!-- Dialecto para MariaDB -->
+            <property name="hibernate.dialect"
+                      value="org.hibernate.dialect.MariaDBDialect"/>
+
+            <!-- Crear / actualizar tablas automáticamente -->
+            <property name="hibernate.hbm2ddl.auto"
+                      value="update"/>
+
+            <!-- Mostrar SQL en consola -->
+            <property name="hibernate.show_sql"
+                      value="true"/>
+
+            <property name="hibernate.format_sql"
+                      value="true"/>
+
+        </properties>
+
+    </persistence-unit>
+
+</persistence>
